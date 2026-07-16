@@ -1,0 +1,106 @@
+Transaction_ID,Product_ID,Product_Name,Category,Price_Unit,Quantity_Sold,Stock_Warehouse,Store_Region
+TX-1001,PROD-ELE-15,Laptop Asus,Elektronik,8000000,5,62,Jawa Tengah
+TX-1002,PROD-PAK-10,Jaket Bomber,Pakaian,450000,9,22,DI Yogyakarta
+TX-1003,PROD-PER-10,Blender Philips,Peralatan Rumah,500000,2,55,Jawa Tengah
+TX-1004,PROD-KEC-10,Serum Vitamin C,Kecantikan,150000,9,50,DI Yogyakarta
+TX-1005,PROD-PER-13,Blender Philips,Peralatan Rumah,500000,10,71,Jawa Timur
+TX-1006,PROD-PAK-13,Jaket Bomber,Pakaian,450000,6,71,Jawa Tengah
+TX-1007,PROD-PAK-10,Celana Chino,Pakaian,300000,2,97 pcs,Jawa Timur
+TX-1008,PROD-MAK-14,Camilan Keripik,Makanan & Minuman,15000,5,11,DKI Jakarta
+TX-1009,PROD-KEC-13,Sunscreen SPF50,Kecantikan,80000,2,141,Jawa Barat
+TX-1010,PROD-KEC-14,Pelembab Wajah,Kecantikan,120000,4,17,Jawa Timur
+TX-1011,PROD-PAK-10,Celana Chino,Pakaian,300000,4,25,DKI Jakarta
+TX-1012,PROD-MAK-15,Camilan Keripik,Makanan & Minuman,15000,6,41,Jawa Barat
+TX-1013,PROD-MAK-15,Kopi Susu 1L,Makanan & Minuman,75000,5,18,DI Yogyakarta
+TX-1014,PROD-PAK-15,Jaket Bomber,Pakaian,450000,4,41,DKI Jakarta
+TX-1015,PROD-PER-15,Rice Cooker,Peralatan Rumah,400000,9,56,Jawa Barat
+TX-1016,PROD-ELE-10,Laptop Asus,Elektronik,8000000,6,102,Jawa Barat
+TX-1017,PROD-ELE-14,,Elektronik,8000000,6,54,DKI Jakarta
+TX-1018,PROD-PER-13,Lampu LED 12W,Peralatan Rumah,45000,3,67,Jawa Tengah
+TX-1019,PROD-PAK-14,Jaket Bomber,Pakaian,450000,9,67,DI Yogyakarta
+TX-1020,PROD-PER-13,Lampu LED 12W,Peralatan Rumah,45000,6,56,Jawa Tengah
+TX-1021,PROD-KEC-10,Pelembab Wajah,Kecantikan,120000,1,28,Jawa Tengah
+TX-1022,PROD-PAK-13,Jaket Bomber,Pakaian,450000,10,16,DKI Jakarta
+TX-1023,PROD-PER-13,Lampu LED 12W,Peralatan Rumah,45000,9,64,DI Yogyakarta
+TX-1024,PROD-ELE-15,TWS Anker,Elektronik,350000,2,137,Jawa Barat
+TX-1025,PROD-MAK-12,,Makanan & Minuman,75000,7,40,DKI Jakarta
+TX-1026,PROD-ELE-15,TWS Anker,Elektronik,350000,5,128,Jawa Tengah
+TX-1027,PROD-KEC-15,Sunscreen SPF50,Kecantikan,80000,5,129,DI Yogyakarta
+TX-1028,PROD-PAK-12,Kemeja Flanel,Pakaian,250000,3,138,DI Yogyakarta
+TX-1029,PROD-ELE-12,TWS Anker,Elektronik,350000,8,4,Jawa Timur
+TX-1030,PROD-MAK-11,Camilan Keripik,Makanan & Minuman,15000,1,61,DI Yogyakarta
+TX-1031,PROD-ELE-15,,Elektronik,8000000,8,17,DI Yogyakarta
+TX-1032,PROD-PAK-15,Kemeja Flanel,Pakaian,250000,8,140,Jawa Tengah
+TX-1033,PROD-MAK-14,Susu UHT Box,Makanan & Minuman,20000,7,54,DI Yogyakarta
+TX-1034,PROD-PAK-12,Jaket Bomber,,450000,7,95,DKI Jakarta
+TX-1035,PROD-KEC-10,Pelembab Wajah,Kecantikan,120000,4,57,Jawa Timur
+TX-1036,PROD-MAK-14,Kopi Susu 1L,Makanan & Minuman,75000,9,58,DI Yogyakarta
+TX-1037,PROD-PAK-10,Kemeja Flanel,Pakaian,250000,1,58,Jawa Timur
+TX-1038,PROD-ELE-10,Smartphone Samsung,Elektronik,4000000,9,60,Jawa Barat
+TX-1039,PROD-PER-14,Blender Philips,Peralatan Rumah,500000,3,146,DI Yogyakarta
+TX-1040,PROD-PER-13,Blender Philips,Peralatan Rumah,500000,7,48,Jawa Timur
+TX-1041,PROD-ELE-13,TWS Anker,Elektronik,350000,6,108,DKI Jakarta
+TX-1042,PROD-PER-10,Lampu LED 12W,Peralatan Rumah,45000,2,15,DKI Jakarta
+TX-1043,PROD-MAK-11,Kopi Susu 1L,Makanan & Minuman,75000,4,48 pcs,DI Yogyakarta
+TX-1044,PROD-PER-13,Blender Philips,Peralatan Rumah,500000,3,71,DKI Jakarta
+TX-1045,PROD-PAK-13,Kemeja Flanel,Pakaian,250000,9,25,Jawa Timur
+TX-1046,PROD-KEC-10,Sunscreen SPF50,Kecantikan,80000,4,42,DKI Jakarta
+TX-1047,PROD-PER-11,Rice Cooker,Peralatan Rumah,400000,7,15,Jawa Tengah
+TX-1048,PROD-PER-13,Blender Philips,Peralatan Rumah,500000,5,116,Jawa Barat
+TX-1049,PROD-PER-15,Lampu LED 12W,Peralatan Rumah,45000,9,124,Jawa Tengah
+TX-1050,PROD-PAK-11,Celana Chino,Pakaian,300000,1,148,DI Yogyakarta
+TX-1051,PROD-ELE-12,TWS Anker,Elektronik,350000,1,12,DI Yogyakarta
+TX-1052,PROD-PER-14,Lampu LED 12W,Peralatan Rumah,45000,3,14,DI Yogyakarta
+TX-1053,PROD-ELE-10,Laptop Asus,Elektronik,8000000,10,17,Jawa Tengah
+TX-1054,PROD-PER-14,Blender Philips,Peralatan Rumah,500000,4,148,DI Yogyakarta
+TX-1055,PROD-ELE-10,TWS Anker,Elektronik,350000,7,149,DI Yogyakarta
+TX-1056,PROD-KEC-12,Pelembab Wajah,Kecantikan,120000,4,80,Jawa Tengah
+TX-1057,PROD-MAK-11,,Makanan & Minuman,15000,5,117,Jawa Barat
+TX-1058,PROD-ELE-13,Laptop Asus,Elektronik,8000000,10,144,Jawa Timur
+TX-1059,PROD-ELE-11,TWS Anker,Elektronik,350000,9,67,Jawa Tengah
+TX-1060,PROD-MAK-11,Kopi Susu 1L,Makanan & Minuman,75000,6,72,Jawa Tengah
+TX-1061,PROD-PER-15,Lampu LED 12W,Peralatan Rumah,45000,5,135,Jawa Timur
+TX-1062,PROD-KEC-15,Pelembab Wajah,Kecantikan,120000,2,34,Jawa Barat
+TX-1063,PROD-ELE-15,Laptop Asus,Elektronik,8000000,9,39,Jawa Barat
+TX-1064,PROD-MAK-11,Susu UHT Box,Makanan & Minuman,20000,6,52,Jawa Barat
+TX-1065,PROD-KEC-12,Pelembab Wajah,Kecantikan,120000,1,23 pcs,DKI Jakarta
+TX-1066,PROD-MAK-10,Kopi Susu 1L,Makanan & Minuman,75000,6,33,Jawa Barat
+TX-1067,PROD-PAK-13,Jaket Bomber,Pakaian,450000,9,109,DI Yogyakarta
+TX-1068,PROD-ELE-10,Laptop Asus,Elektronik,8000000,3,139 pcs,Jawa Timur
+TX-1069,PROD-MAK-14,Susu UHT Box,Makanan & Minuman,20000,3,110,Jawa Tengah
+TX-1070,PROD-ELE-12,Smartphone Samsung,Elektronik,4000000,1,91,Jawa Tengah
+TX-1071,PROD-PAK-10,Jaket Bomber,Pakaian,450000,6,143,DKI Jakarta
+TX-1072,PROD-KEC-11,Serum Vitamin C,Kecantikan,150000,4,41,Jawa Tengah
+TX-1073,PROD-PER-11,Blender Philips,Peralatan Rumah,500000,6,105,Jawa Tengah
+TX-1074,PROD-MAK-15,Kopi Susu 1L,Makanan & Minuman,75000,2,97,Jawa Timur
+TX-1075,PROD-PER-11,Blender Philips,Peralatan Rumah,500000,8,89,Jawa Barat
+TX-1076,PROD-PAK-10,Kemeja Flanel,Pakaian,250000,4,102,Jawa Barat
+TX-1077,PROD-MAK-12,Kopi Susu 1L,Makanan & Minuman,75000,6,130,DKI Jakarta
+TX-1078,PROD-KEC-10,Pelembab Wajah,Kecantikan,120000,2,66,Jawa Tengah
+TX-1079,PROD-KEC-10,Pelembab Wajah,Kecantikan,120000,2,111,Jawa Barat
+TX-1080,PROD-MAK-14,Camilan Keripik,Makanan & Minuman,15000,9,29,DKI Jakarta
+TX-1081,PROD-KEC-12,Sunscreen SPF50,,80000,1,111,Jawa Timur
+TX-1082,PROD-KEC-15,Serum Vitamin C,,150000,4,93,DKI Jakarta
+TX-1083,PROD-ELE-12,TWS Anker,Elektronik,350000,10,80,Jawa Timur
+TX-1084,PROD-MAK-12,,Makanan & Minuman,20000,7,83 pcs,DKI Jakarta
+TX-1085,PROD-MAK-11,Susu UHT Box,,20000,4,107,DKI Jakarta
+TX-1086,PROD-PAK-14,Jaket Bomber,Pakaian,450000,5,103,DI Yogyakarta
+TX-1087,PROD-ELE-12,Smartphone Samsung,Elektronik,4000000,4,110,DI Yogyakarta
+TX-1088,PROD-KEC-12,Serum Vitamin C,Kecantikan,150000,8,113,DKI Jakarta
+TX-1089,PROD-PAK-13,Jaket Bomber,Pakaian,450000,3,21,Jawa Barat
+TX-1090,PROD-KEC-15,Serum Vitamin C,Kecantikan,150000,10,85,Jawa Timur
+TX-1091,PROD-PAK-12,Jaket Bomber,Pakaian,450000,4,50,Jawa Tengah
+TX-1092,PROD-ELE-11,Laptop Asus,Elektronik,8000000,8,18,DKI Jakarta
+TX-1093,PROD-PER-14,Lampu LED 12W,Peralatan Rumah,45000,4,98,DKI Jakarta
+TX-1094,PROD-PER-11,Blender Philips,,500000,1,27 pcs,DKI Jakarta
+TX-1095,PROD-PAK-15,Kemeja Flanel,Pakaian,250000,9,118,Jawa Timur
+TX-1096,PROD-KEC-10,Sunscreen SPF50,Kecantikan,80000,8,34,DKI Jakarta
+TX-1097,PROD-KEC-14,Serum Vitamin C,Kecantikan,150000,6,113 pcs,DI Yogyakarta
+TX-1098,PROD-KEC-14,Pelembab Wajah,Kecantikan,120000,8,40,DKI Jakarta
+TX-1099,PROD-PER-11,Rice Cooker,Peralatan Rumah,400000,5,133 pcs,DKI Jakarta
+TX-1100,PROD-PAK-13,Celana Chino,Pakaian,300000,2,73,Jawa Tengah
+TX-1021,PROD-KEC-10,Pelembab Wajah,Kecantikan,120000,1,28,Jawa Tengah
+TX-1011,PROD-PAK-10,Celana Chino,Pakaian,300000,4,25,DKI Jakarta
+TX-1097,PROD-KEC-14,Serum Vitamin C,Kecantikan,150000,6,113 pcs,DI Yogyakarta
+TX-1017,PROD-ELE-14,,Elektronik,8000000,6,54,DKI Jakarta
+TX-1064,PROD-MAK-11,Susu UHT Box,Makanan & Minuman,20000,6,52,Jawa Barat
