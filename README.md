@@ -2,7 +2,7 @@
 
 Sebuah pipa data (*data pipeline*) ujung-ke-ujung (*end-to-end*) dan *dashboard business intelligence* interaktif yang dirancang untuk mensimulasikan otomatisasi **Master Data Operations** serta sistem kendali logistik dalam lingkungan ritel korporat. Aplikasi ini bertindak sebagai penyaring data operasional (*data gatekeeper*), memastikan penjaminan kualitas data (*data quality assurance/QA*) yang ketat sebelum menyajikan metrik komersial dan inventaris gudang.
 
-🚀 **Aplikasi Web Live:** [INSERT_YOUR_STREAMLIT_URL_HERE]
+🚀 **Aplikasi Web Live:** [https://retail-supply-chain-dashboard-riyadhi.streamlit.app/]
 
 ---
 
